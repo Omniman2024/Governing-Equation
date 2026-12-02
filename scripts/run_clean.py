@@ -45,6 +45,7 @@ def main():
             print(f"  {name:14s}: {format_equation(coef_df[name].values, tol=1e-2)}")
         coef_path = os.path.join(out_dir, f"coefficients_{method_name}.csv")
         metrics_path = os.path.join(out_dir, f"metrics_{method_name}.csv")
+        
         save_csv_fresh(coef_df, coef_path)
         save_csv_fresh(metrics_df, metrics_path)
         scatter_path = os.path.join(plot_dir, f"fig2_11_scatter_{method_name}.png")

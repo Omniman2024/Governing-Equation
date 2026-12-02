@@ -15,7 +15,6 @@ def main():
     if os.path.exists(out_path):
         os.remove(out_path)
         print(f"Removed existing file: {out_path}")
-
     save_dataset(dataset, out_path)
 
     alpha_true = dataset["sample_alpha_true"]
