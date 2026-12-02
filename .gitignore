@@ -1,3 +1,5 @@
-data/
-results/
+data/noisy/
+data/raw/
+results/clean/
+results/noisy/
 src/__pycache__/
