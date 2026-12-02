@@ -116,7 +116,7 @@ pip install -r requirements.txt
 
 ---
 
-### 4. Run the Pipeline
+### 3. Run the Pipeline
 
 Run the scripts in order from the **project root directory**:
 
@@ -151,7 +151,7 @@ python scripts/generate_data.py && python scripts/run_clean.py && python scripts
 
 ---
 
-### 5. Generated Outputs
+### 4. Generated Outputs
 
 After running the full pipeline, the following files are created locally:
 
