@@ -16,9 +16,8 @@ With $g = 9.81$, $L = 2.5$, $b = 0.1$, and $m = 0.25$, the exact coefficients ar
 
 * **Simulation:** 100 trajectories integrated over $t \in [0, 10]\text{ s}$ ($\Delta t = 0.02\text{ s}$) with $\theta_0 \sim \mathcal{U}(-0.1, 0.1)$ and $\omega_0 = 0$; 10 interior points sampled per trajectory ($N = 1000$).
 * **Feature Library ($\Theta$):** 28 candidate nonlinear terms (polynomials up to 5th order, trigonometric functions, and cross-terms of $\theta$ and $\dot{\theta}$), mean-centered and $L_2$-normalized before fitting.
-* **Derivative Estimation:**
-  * **Backward Difference:** $\ddot{\theta}_i \approx \frac{\dot{\theta}_i - \dot{\theta}_{i-1}}{\Delta t}$ which results in $O(\Delta t)$ accuracy.
-  * **Central Difference:** $\ddot{\theta}_i \approx \frac{\dot{\theta}_{i+1} - \dot{\theta}_{i-1}}{2\Delta t}$ which results in $O(\Delta t^2)$ accuracy.
+* **Backward Difference:** $`\ddot{\theta}_i \approx \frac{\dot{\theta}_i - \dot{\theta}_{i-1}}{\Delta t}`$ which results in $O(\Delta t)$ accuracy.
+* **Central Difference:** $`\ddot{\theta}_i \approx \frac{\dot{\theta}_{i+1} - \dot{\theta}_{i-1}}{2\Delta t}`$ which results in $O(\Delta t^2)$ accuracy.
 * **Regularization Solvers:** Ordinary Least Squares (OLS), Ridge ($L_2$), Elastic Net ($\alpha = 0.5$ and $\alpha = 0.9$), and Lasso ($L_1$).
 * **Evaluation:** Active term count ($\vert{}w_j\vert{} > 10^{-2}$) and centered acceleration RMSE against the exact analytical $\ddot{\theta}_{\text{true}}$.
 
