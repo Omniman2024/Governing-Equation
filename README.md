@@ -25,6 +25,7 @@ With $g = 9.81$, $L = 2.5$, $b = 0.1$, and $m = 0.25$, the exact coefficients ar
 
 ## Repository Structure
 
+
 ```text
 governing-equation-discovery/
 ├── data/
